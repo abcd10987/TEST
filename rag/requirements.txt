@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-json-logger
+sentence-transformers
+numpy
+openai
+rank_bm25
+langchain-text-splitters
+pymupdf
